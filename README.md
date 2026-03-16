@@ -1,2 +1,9 @@
 # Doctor-Appointment-System
-CSE 327 project 
+Group-1
+1.   Sk. Ilham Bin Rahman
+2.	 Rubayat Sakib Sadaat 2131840642
+3.	 Aksha Mahzabin 2112330042
+4.	 Md. Ahsanul Hoque 2222048642
+
+
+
