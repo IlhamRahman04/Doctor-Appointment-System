@@ -1,0 +1,228 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f2f7; /* Light blue background for consistency */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-container,
+.dashboard-container {
+    background-color: #ffffff; /* White background for containers */
+    padding: 30px; /* Keep padding */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 96%; /* Take a large percentage of the width */
+    max-width: none; /* Remove max-width constraint */
+    margin: 20px auto; /* Add margin and center the container */
+    text-align: center;
+}
+
+.login-container h2,
+.dashboard-container h2 {
+    margin-bottom: 20px;
+    color: #263238; /* Darker blue-gray for headings */
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #546e7a; /* Muted blue-gray for labels */
+}
+
+.input-group input[type="text"],
+.input-group input[type="password"],
+.input-group input[type="email"],
+.input-group input[type="date"],
+.input-group input[type="time"],
+.input-group textarea,
+.input-group select {
+    width: 100%; /* Make them take full width of parent */
+    padding: 10px;
+    border: 1px solid #b0bec5; /* Lighter blue-gray border */
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+button[type="submit"] {
+    background-color: #007bff; /* Primary blue */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+.error-message {
+    color: #dc3545; /* Red for errors */
+    margin-bottom: 15px;
+}
+
+.success-message {
+    color: #28a745; /* Green for success */
+    margin-bottom: 15px;
+}
+
+.dashboard-container nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+}
+
+.dashboard-container nav ul li {
+    margin-bottom: 15px;
+}
+
+.dashboard-container nav ul li a {
+    text-decoration: none;
+    color: #007bff; /* Primary blue for links */
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.dashboard-container nav ul li a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.dashboard-container p a {
+    color: #6c757d; /* Muted gray for general links */
+    text-decoration: none;
+}
+
+.dashboard-container p a:hover {
+    text-decoration: underline;
+}
+
+/* Table Styling from admin_view_appointments.php and admin_manage_patients.php */
+/* Basic Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow-x: auto; /* Add horizontal scroll if content overflows */
+    display: block; /* Required for overflow-x to work on tables in some browsers */
+    table-layout: auto; /* Allow browser to determine column widths based on content */
+}
+th, td {
+    border: 1px solid #b0bec5; /* Consistent border color */
+    padding: 8px;
+    text-align: left;
+    vertical-align: top;
+    word-break: break-word; /* Break long words to prevent overflow */
+}
+th {
+    background-color: #cfd8dc; /* Lighter blue-gray for table headers */
+    color: #263238;
+    text-align: center; /* Center align table headers */
+}
+th a {
+    text-decoration: none;
+    color: #263238;
+}
+th a:hover {
+    text-decoration: underline;
+}
+
+.action-buttons button, .action-buttons a {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+.edit-button {
+    background-color: #007bff;
+}
+.delete-button {
+    background-color: #dc3545;
+}
+.approve-button {
+    background-color: #28a745;
+}
+.decline-button {
+    background-color: #dc3545;
+}
+
+.edit-button:hover {
+    background-color: #0056b3;
+}
+.delete-button:hover,
+.decline-button:hover {
+    background-color: #c82333;
+}
+.approve-button:hover {
+    background-color: #218838;
+}
+
+.status-form select, .status-form button {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #b0bec5;
+}
+.status-form button {
+    background-color: #007bff;
+    color: white;
+}
+.status-form button:hover {
+    background-color: #0056b3;
+}
+
+.form-section {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    text-align: left;
+    border: 1px solid #eceff1; /* Very light border */
+}
+.form-section h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #263238;
+}
+
+.info-group {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: left;
+    border: 1px solid #eceff1;
+}
+
+.info-group h3 {
+    margin-top: 0;
+    color: #263238;
+    border-bottom: 1px solid #cfd8dc;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.info-item p {
+    margin: 5px 0;
+    color: #546e7a;
+}
+
+.info-item span {
+    font-weight: bold;
+    color: #37474f;
+}

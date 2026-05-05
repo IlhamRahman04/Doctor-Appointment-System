@@ -1,0 +1,15 @@
+[2026-05-05 08:56:46] SMS  -> path-fix-test
+[2026-05-05 08:56:46] Admin counter incremented for: path-fix-test
+[2026-05-05 10:57:45] SMS  -> Appointment for patient #2 with doctor #1 on 2026-05-01 14:00 | [EMERGENCY] [Basic appointment + SMS reminder] | Cost: 550 BDT | Reason: none
+[2026-05-05 10:57:45] Admin counter incremented for: Appointment for patient #2 with doctor #1 on 2026-05-01 14:00 | [EMERGENCY] [Basic appointment + SMS reminder] | Cost: 550 BDT | Reason: none
+[2026-05-05 09:27:20] Email -> test@example.com | Appointment Confirmation | email-path-fix-test
+[2026-05-05 09:27:20] SMS  -> email-path-fix-test
+[2026-05-05 11:32:13] Email -> ilham.fujikon.bd@gmail.com | Appointment Confirmation | Appointment for patient #2 with doctor #2 on 2026-05-13 17:32 | [EMERGENCY] [Basic appointment + follow-up] | Cost: 700 BDT | Reason: none
+
+[2026-05-05 11:32:13] SMS  -> Appointment for patient #2 with doctor #2 on 2026-05-13 17:32 | [EMERGENCY] [Basic appointment + follow-up] | Cost: 700 BDT | Reason: none
+
+[2026-05-05 11:32:13] Admin counter incremented for: Appointment for patient #2 with doctor #2 on 2026-05-13 17:32 | [EMERGENCY] [Basic appointment + follow-up] | Cost: 700 BDT | Reason: none
+
+[2026-05-05 12:52:04] Email -> ilham.fujikon.bd@gmail.com | Appointment Confirmation | Appointment for patient #2 with doctor #2 on 2026-05-14 16:55 | [EMERGENCY] [Basic appointment + SMS reminder + follow-up] | Cost: 750 BDT | Reason: checkup
+[2026-05-05 12:52:04] SMS  -> Appointment for patient #2 with doctor #2 on 2026-05-14 16:55 | [EMERGENCY] [Basic appointment + SMS reminder + follow-up] | Cost: 750 BDT | Reason: checkup
+[2026-05-05 12:52:04] Admin counter incremented for: Appointment for patient #2 with doctor #2 on 2026-05-14 16:55 | [EMERGENCY] [Basic appointment + SMS reminder + follow-up] | Cost: 750 BDT | Reason: checkup
